@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"
+        <title><i> @SteamedEgg</i> </title>
+        
+    <style>
+        body {
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin:0;
+            background-color:#fff0f5;
+            font-family:Arial, sans-serif;
+            transition: background-color 0.3s ease;
+        }
+
+        h1{
+            color:#ff69b4;
+            font-size: 2.5rem;
+            font-weight:600;
+            text-shawdow:2px 2px 4px rgba(255,182,193,0.3);
+        }
+        p{
+            color:#ff85b2;
+            font-size: 1.2 rem;
+        }
+        button{
+            padding:12px 24px;
+            font-size: 1.1rem;
+            border:none;
+            border-radius: 8px;
+            background: color #ffb6c1;
+            color:white;
+            cursor:pointer;
+            transition:all 0.2s ease;
+        
+
+        }
+        button:hover{
+            transform:scale(1.05);
+            background-color:#ff85a2
+        }
+    </style>
+</head>
+<body>
+    <h1 id="greeting">Hello there!</h1>
+    <p>click the button to give me a new cute background!:p</p>
+    <button onclick="ch()">Magic Change Color!</button>
+    <script>
+        const hour = new Date().getHours();
+       
+        const greetingEl = document.getElementById('greeting');
+
+        
+        if (hour < 12) {
+           
+            greetingEl.textContent = 'Good morning! Have a great day ☀️';
+        } else if (hour < 18) {
+        
+            greetingEl.textContent = 'Good afternoon! Need a break? 🍹';
+        } else {
+            greetingEl.textContent = 'Good evening! You did great today 🌙';
+        }
+
+        function ch() {
+            const colors = ['#f0f8ff', '#fff0f5', '#f5fffa', '#fffacd', '#ffe4e1', '#e6e6fa'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+</body>
+
+</html>
