@@ -43,12 +43,16 @@
             transform:scale(1.05);
             background-color:#ff85a2
         }
+        #cat{font-size=100x;
+        margin:30px 0
+        }
     </style>
 </head>
 <body>
     <h1 id="greeting">Hello there!</h1>
-    <p>click the button to give me a new cute background!:p</p>
-    <button onclick="ch()">Magic Change Color!</button>
+    <div id = "cat" style="font-size:100px;">?</div>
+    <p>click the button to summon a random cat!:p</p>
+    <button onclick="ch();cat()">meow</button>
     <script>
         const hour = new Date().getHours();
        
@@ -69,6 +73,10 @@
             const colors = ['#f0f8ff', '#fff0f5', '#f5fffa', '#fffacd', '#ffe4e1', '#e6e6fa'];
             const randomColor = colors[Math.floor(Math.random() * colors.length)];
             document.body.style.backgroundColor = randomColor;
+        }
+        function cat(){
+          const cats = ['🐱','😺','😸','😻','🙀','😽','🐈']
+          document.getElementById('cat').innerText = cats[Math.floor(Math.random()*cats.length)]
         }
     </script>
 </body>
